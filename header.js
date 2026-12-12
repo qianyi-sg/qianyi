@@ -71,6 +71,16 @@
     </header>
   `;
 
+  const headerEl = host.querySelector('header');
+  if (headerEl) {
+    headerEl.style.position = 'sticky';
+    headerEl.style.top = '0';
+    headerEl.style.zIndex = '30';
+    headerEl.style.backgroundColor = 'rgba(250, 248, 245, 0.95)';
+    headerEl.style.backdropFilter = 'blur(4px)';
+    headerEl.style.webkitBackdropFilter = 'blur(4px)';
+  }
+
   const form = document.getElementById('lot-jump-form');
   const input = document.getElementById('lot-number-input');
   if (form && input) {
