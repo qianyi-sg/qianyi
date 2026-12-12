@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>籤意 QianYi · 四馬路觀音堂解籤 · Kwan Im Thong Hood Cho Temple Divine Lot Interpretation</title>
+  <meta
+    name="description"
+    content="Landing hub for 籤意 QianYi (四馬路觀音堂解籤) — browse 100 static HTML divine lot pages from Kwan Im Thong Hood Cho Temple or read temple etiquette and history guides."
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg-paper: #FAF8F5;
+      --bg-card: #F2EFE9;
+      --bg-card-soft: #F7F4EE;
+      --border-hairline: #E4DDD2;
+      --ink-primary: #1E1D1B;
+      --ink-secondary: #4A463F;
+      --ink-muted: #6E685F;
+      --accent-celadon: #2F5D50;
+      --accent-celadon-wash: rgba(47, 93, 80, 0.085);
+      --accent-vermilion: #9E2A2B;
+      --accent-vermilion-wash: rgba(158, 42, 43, 0.09);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: #EAE4DA;
+    }
+
+    body {
+      margin: 0;
+      background-color: #FAF8F5;
+      color: var(--ink-primary);
+      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    }
+
+    .font-zh-serif {
+      font-family: 'Noto Serif TC', 'Noto Sans TC', serif;
+    }
+
+    .font-zh-sans {
+      font-family: 'Noto Sans TC', 'Inter', sans-serif;
+    }
+
+    .page-container {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      min-height: 100vh;
+      background-color: var(--bg-paper);
+      border-left: 1px solid var(--border-hairline);
+      border-right: 1px solid var(--border-hairline);
+    }
+
+    .seal-badge {
+      background-color: var(--accent-vermilion);
+      color: #FAF8F5;
+      border: 1.5px solid rgba(250, 248, 245, 0.45);
+      box-shadow: inset 0 0 0 1px rgba(158, 42, 43, 0.35);
+    }
+
+    .guidance-callout {
+      background-color: var(--accent-celadon-wash);
+      border: 1px solid rgba(47, 93, 80, 0.26);
+      border-left: 3.5px solid var(--accent-celadon);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+  </style>
+</head>
+<body id="top">
+  <div class="page-container">
+    <div id="site-header" data-active-nav="home"></div>
+
+    <main class="px-4 py-5 space-y-6">
+      <section class="bg-[#F2EFE9] border border-[#E4DDD2] rounded-2xl p-4 sm:p-5 space-y-4">
+        <div class="space-y-0.5">
+          <p class="font-zh-serif font-bold text-base text-[#1E1D1B]">籤意 · 古籤今解，其意自明</p>
+          <p class="text-xs font-semibold text-[#2F5D50]"><span class="text-[#9E2A2B]">QianYi</span> · Ancient Wisdom. Modern Understanding.</p>
+        </div>
+
+        <p class="text-sm sm:text-base text-[#4A463F]">
+          Each Guan Yin lot carries a message expressed through traditional Chinese poetry. Rich in history and symbolism, these verses often hold meanings that can be difficult to understand today.
+          <br><br>QianYi offers careful English translations and thoughtful interpretations, helping you understand the meaning behind each lot and discover how Guan Yin's guidance can offer perspective, direction and reassurance as you navigate life's questions, decisions and challenges.
+        </p>
+
+        <div class="guidance-callout mt-2">
+          <p class="text-xs font-semibold uppercase tracking-wider text-[#2F5D50] mb-1">
+            Every Lot Has a Lesson
+          </p>
+          <p class="text-sm sm:text-base text-[#1E1D1B]">
+            Whether you draw an Upper Lot (上籤) or a Lower Lot (下籤), remember: a favourable lot is no reason for complacency, and an unfavourable one is no reason for despair.<br><br>Upper lots remind us to remain humble and keep striving, while lower lots encourage us to pause, reflect and reconsider our path. A lot offers insight into present circumstances, not a fixed verdict on our future.
+          </p>
+        </div>
+      </section>
+
+      <section id="lot-directory" class="bg-[#F2EFE9] border border-[#E4DDD2] rounded-2xl p-4 sm:p-5">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <h2 class="font-display text-sm font-bold uppercase tracking-wider text-[#1E1D1B]">
+            Select Your Lot Number
+          </h2>
+        </div>
+        <div id="home-lot-grid" class="grid grid-cols-5 sm:grid-cols-10 gap-1.5"></div>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="font-display text-sm font-bold uppercase tracking-wider text-[#1E1D1B]">
+          Guides &amp; History
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <a
+            href="./etiquette.html"
+            class="block bg-[#F2EFE9] hover:bg-[#EAE4DA] border border-[#E4DDD2] rounded-xl p-4 no-underline transition"
+          >
+            <p class="font-zh-serif font-bold text-base text-[#1E1D1B]">敬香與求籤禮儀</p>
+            <p class="text-xs font-semibold text-[#2F5D50] mt-0.5">Etiquette Guide</p>
+            <p class="text-xs text-[#4A463F] mt-1.5">
+              Unsure how to draw a lot properly? Follow the step-by-step Waterloo Street ritual—from lighting incense to confirming your number with Poh Pwei (擲筊).
+            </p>
+          </a>
+
+          <a
+            href="./history.html"
+            class="block bg-[#F2EFE9] hover:bg-[#EAE4DA] border border-[#E4DDD2] rounded-xl p-4 no-underline transition"
+          >
+            <p class="font-zh-serif font-bold text-base text-[#1E1D1B]">四馬路觀音堂歷史與百籤傳統</p>
+            <p class="text-xs font-semibold text-[#2F5D50] mt-0.5">Temple History</p>
+            <p class="text-xs text-[#4A463F] mt-1.5">
+              Why do devotees flock to Waterloo Street? Discover the 1884 roots of Kwan Im Thong Hood Cho Temple and the centuries-old story behind its 100 sacred slips.
+            </p>
+          </a>
+        </div>
+      </section>
+
+      <section id="about-qianyi" class="space-y-3">
+        <h2 class="font-display text-sm font-bold uppercase tracking-wider text-[#1E1D1B]">
+          About
+        </h2>
+        <a
+          href="./about.html"
+          class="block bg-[#F2EFE9] hover:bg-[#EAE4DA] border border-[#E4DDD2] rounded-xl p-4 no-underline transition"
+        >
+          <p class="font-zh-serif font-bold text-base text-[#1E1D1B]">關於籤意</p>
+          <p class="text-xs font-semibold text-[#2F5D50] mt-0.5">About QianYi</p>
+          <p class="text-xs text-[#4A463F] mt-1.5">
+            Find out how to read your lot beyond a simple "good" or "bad" label—and how QianYi decodes classical poetry into practical guidance across 15 everyday life areas.
+          </p>
+        </a>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+  </div>
+
+  <script src="./header.js"></script>
+  <script src="./footer.js"></script>
+  <script>
+    (function () {
+      const grid = document.getElementById('home-lot-grid');
+
+      if (grid) {
+        for (let i = 1; i <= 100; i += 1) {
+          const link = document.createElement('a');
+          link.href = `./lot-${i}.html`;
+          link.textContent = String(i);
+          link.className =
+            'py-1.5 text-center rounded-lg text-xs font-medium bg-[#FAF8F5] hover:bg-[#2F5D50] hover:text-[#FAF8F5] border border-[#E4DDD2] text-[#1E1D1B] no-underline transition';
+          grid.appendChild(link);
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
